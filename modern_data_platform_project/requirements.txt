@@ -1,0 +1,12 @@
+
+pandas
+numpy
+scikit-learn
+streamlit
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+joblib
+matplotlib
+schedule

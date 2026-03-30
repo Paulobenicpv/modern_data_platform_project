@@ -1,0 +1,7 @@
+id_venda,produto,quantidade,preco,data
+1,Notebook,2,3500,2025-01-01
+2,Mouse,5,80,2025-01-01
+3,Teclado,3,150,2025-01-02
+4,Notebook,1,3500,2025-01-03
+5,Cadeira,2,900,2025-01-03
+6,Mouse,4,80,2025-01-04
